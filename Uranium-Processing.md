@@ -33,7 +33,7 @@ Also keep in mind the objective of this document is to adapt real processes into
 - Initial Refinement:
   - Roasting 
   - Leaching with [H<sub>2</sub>SO<sub>4</sub>](https://github.com/rosaqq/Naschkatze/wiki/Sulfuric-Acid) - agitate 4h to 48h at ambient temperature, pH 1.5.  
-    5 kilograms of manganese dioxide or 1.5 kilograms of sodium chlorate per ton of ore used to force hexavalent oxidation state.
+    5 kilograms of manganese dioxide or 1.5 kilograms of [sodium chlorate](https://github.com/rosaqq/Naschkatze/wiki/Sodium-Chlorate) per ton of ore used to force hexavalent oxidation state.
   - Clarification of leachate, separate clear pregnant leaching solution.
   - Solvent extraction with DEHPA (di(2-ethylhexyl)phosphoric acid).
   - Precipitation with aqueous ammonia (NH<sub>3</sub>).
