@@ -1,5 +1,5 @@
-This page contains information based on the Encyclopedia Britannica's [Uranium Processing trail](https://www.britannica.com/technology/uranium-processing).  
-I decided to focus on the acid leaching (H<sub>2</sub>SO<sub>4</sub>) and solvent extraction pathway, and thus the information here will focus on these methods.  
+This page contains information based on the Encyclopedia Britannica's [Uranium Processing trail](https://www.britannica.com/technology/uranium-processing) and the processes used by British Nuclear Fuels PLC for the conversion of uranium ore concentrates to uranium metal and uranium hexafluoride<sup>1</sup>.  
+I decided to focus on the acid leaching and solvent extraction pathway, and thus the information here will focus on these methods.  
 
 Also keep in mind the objective of this document is to adapt real processes into a _realistic_ yet implementable minecraft mod. Simplification, creative liberty, selective use of reality will be employed and this should not be considered an accurate reference to the actual uranium refinement processes.
 
@@ -9,16 +9,43 @@ Also keep in mind the objective of this document is to adapt real processes into
 - [ ] Gear towards game implementation
 
 ### General Outline:
-- [Mining and Concentrating](#mining-and-concentrating)
-- [Roasting](#roasting)
-- [Leaching](#leaching)
-- [Treatment of Leachates](#treatment-of-leachates)
-- [Precipitation of Yellowcake](#precipitation-of-yellowcake)
-- [Refining of Yellowcake](#refining-of-yellowcake)
-- [Conversion and isotopic enrichment]()
+
+- [Game Implementation Plan](#game-implementation-play)
+- [Scientific Background](#scientific-background)
+  - [Mining and Concentrating](#mining-and-concentrating)
+  - [Roasting](#roasting)
+  - [Leaching](#leaching)
+  - [Treatment of Leachates](#treatment-of-leachates)
+  - [Precipitation of Yellowcake](#precipitation-of-yellowcake)
+  - [Refining of Yellowcake](#refining-of-yellowcake)
+  - [Conversion and isotopic enrichment]()
+
+# Game Implementation Plan
+ 
+- 2 ore levels: 
+  - near surface: DepthAverageConfig with base line at TBD
+  - deep: DepthAverageConfig with base line at TBD
+
+Processing outline: fine crushed ore -> initial refinement (leaching) -> precipitation into yellowcake -> purification -> 
+
+- Process begins by pulverizing ore (-> Crushed Uraninite, TExp pulverizer, impl. Grinder)
+- Initial Refinement:
+  - Roasting 
+  - Leaching with H<sub>2</sub>SO<sub>4</sub> - agitate 4h to 48h at ambient temperature, pH 1.5.  
+  5 kilograms of manganese dioxide or 1.5 kilograms of sodium chlorate per ton of ore used to force hexavalent oxidation state.
+  - Clarification of leachate, separate clear pregnant leaching solution.
+- Yellowcake
+- Purification
+  - Nitric acid (HNO<sub>3</sub>)
+  - Solvent extraction, 20% v/v tributyl phosphate in odorless kerosene.
+  - Evaporation: pure uranyl nitrate @ 11% w/v U -> 110% w/v U molten concentrate.
+  - Thermal decomposition of the concentrate (300-350°C) -> Uranium Trioxide, NO<sub>x</sub>, oxygen and steam.
+  - Nitrous fumes can be used to recover nitric acid.
+
+# Scientific background
 
 ## Mining and Concentrating
-Uranium ores occur in deposits that are both near-surface and very deep (e.g., 300 to 1,200 metres). The deep ores sometimes occur in seams as thick as 30 metres. Surface uranium ores are readily mined with large earth — moving equipment, while deep deposits are mined by traditional vertical — shaft and drift methods.
+Uranium ores occur in deposits that are both near-surface and very deep (e.g., 300 to 1,200 metres). The deep ores sometimes occur in seams as thick as 30 metres.
 
 Uranium ores typically contain only a small amount of uranium-bearing minerals, and these are not amenable to smelting by direct pyrometallurgical methods; instead, hydrometallurgical procedures must be used to extract and purify the uranium values. Physical concentration would greatly reduce the load on hydrometallurgical processing circuits, but none of the conventional beneficiation methods typically employed in mineral processing — e.g., gravity, flotation, electrostatics, and even hand sorting — are generally applicable to uranium ores. With few exceptions, concentration methods result in excessive loss of uranium to tailings.
 
@@ -28,15 +55,13 @@ The hydrometallurgical processing of uranium ores is frequently preceded by a hi
 ## Leaching
 Roasted uranium ores are leached of their uranium values by both acidic and alkaline aqueous solutions. For the successful operation of all leaching systems, uranium must either be initially present in the more stable hexavalent state or be oxidized to that state in the leaching process.
 
-Acid leaching is commonly performed by agitating an ore-leach mixture for 4 to as long as 48 hours at ambient temperature. Except in special circumstances, sulfuric acid is the leachant used; it is supplied in amounts sufficient to obtain a final leach liquor at about pH 1.5. Sulfuric acid leaching circuits commonly employ either manganese dioxide or chlorate ion to oxidize the tetravalent uranium ion (U<sup>4+</sup>) to the hexavalent uranyl ion (UO<sub>2</sub><sup>2+</sup>). Typically, about 5 kilograms (11 pounds) of manganese dioxide or 1.5 kilograms of sodium chlorate per ton suffice to oxidize tetravalent uranium. In any case, the oxidized uranium reacts with the sulfuric acid to form a uranyl sulfate complex anion, [UO<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>]<sup>4-</sup>.
+Acid leaching is commonly performed by agitating an ore-leach mixture for 4 to as long as 48 hours at ambient temperature. Except in special circumstances, sulfuric acid is the leachant used; it is supplied in amounts sufficient to obtain a final leach liquor at about pH 1.5. Sulfuric acid leaching circuits commonly employ either manganese dioxide or chlorate ion to oxidize the tetravalent uranium ion (U<sup>4+</sup>) to the hexavalent uranyl ion (UO<sub>2</sub><sup>2+</sup>). Typically, about 5 kilograms of manganese dioxide or 1.5 kilograms of sodium chlorate per ton suffice to oxidize tetravalent uranium. In any case, the oxidized uranium reacts with the sulfuric acid to form a uranyl sulfate complex anion, [UO<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>]<sup>4-</sup>.
 
-Uranium ores that contain significant amounts of basic minerals such as calcite or dolomite are leached with 0.5 to 1 molar sodium carbonate solutions. Although a variety of reagents has been studied and tested, oxygen is the uranium oxidant of choice. Typically, candidate ores are leached in air at atmospheric pressure and at 75° to 80° C for periods that vary with the particular ore. The alkaline leachant reacts with uranium to form a readily soluble uranyl carbonate complex ion, [UO<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub>]<sup>4-</sup>.
-
-Prior to further processing, solutions resulting from either acidic or carbonate leaching must be clarified. Large-scale separation of clays and other ore slimes is accomplished through the use of effective flocculants, including polyacrylamides, guar gum, and animal glue.
+Prior to further processing, solutions resulting from leaching must be clarified. Large-scale separation of clays and other ore slimes is accomplished through the use of effective flocculants, including polyacrylamides, guar gum, and animal glue.
 
 ## Treatment of Leachates
 
-Uranium can be removed from acidic ore leach-liquors through solvent extraction. In industrial methods, alkyl phosphoric acids—e.g., di(2-ethylhexyl) phosphoric acid—and secondary and tertiary alkyl amines are the usual solvents.
+Uranium can be removed from acidic ore leach-liquors through solvent extraction. In industrial methods, alkyl phosphoric acids — e.g., di(2-ethylhexyl) phosphoric acid — and secondary and tertiary alkyl amines are the usual solvents.
 
 ## Precipitation of Yellowcake
 
@@ -84,3 +109,6 @@ Certain alloys of depleted uranium are also used in armour for tanks and other m
 Pellets made of low-enrichment UO2 are universally employed as fuel in commercial light-water reactors that produce electrical energy. The pellets are made by blending appropriate quantities of enriched and natural or depleted UO2 powders, mechanically compacting them, adding an organic binder, pressing into pellets, heating to burn off the binder, and finally sintering at high temperature to 95 percent theoretical density. Fuel pins are fabricated by loading the pellets into a Zircaloy tube.
 
 Similar procedures are employed to fabricate mixed uranium-plutonium dioxide (MOX) pellets for use in fast-neutron breeder reactors. Unirradiated MOX fuel typically contains 20 to 35 percent plutonium dioxide.
+
+#### Footnotes:
+1. Naylor, A., Ellis, J.F. and Watson, R.H. (1986), Chemical aspects of nuclear fuel fabrication processes. J. Chem. Technol. Biotechnol., 36: 162-168. https://doi.org/10.1002/jctb.280360403
