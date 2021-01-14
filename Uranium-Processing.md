@@ -5,9 +5,8 @@ I decided to focus on the acid leaching and solvent extraction pathway, and thus
 Also keep in mind the objective of this document is to adapt real processes into a _realistic_ yet implementable minecraft mod. Simplification, creative liberty, selective use of reality will be employed and this should not be considered an accurate reference to the actual uranium refinement processes.
 
 ### To do:
-- [x] Initial information collection
-- [ ] Parse and select preferred pathways
-- [ ] Gear towards game implementation
+- [ ] Add DEHPA page
+- [ ] Add TBP page
 
 ### General Outline:
 
@@ -24,8 +23,8 @@ Also keep in mind the objective of this document is to adapt real processes into
 # Game Implementation Plan
  
 - 2 ore levels: 
-  - near surface: DepthAverageConfig with base line at TBD
-  - deep: DepthAverageConfig with base line at TBD
+  - Near surface: DepthAverageConfig with base line at TBD
+  - Deep: DepthAverageConfig with base line at TBD
 
 **Basic process outline: Ore Crushing -> Initial Refinement (leaching) -> Yellowcake Precipitation -> Purification-> Uranium Dioxide**
 
@@ -74,7 +73,8 @@ Uranium can be removed from acidic ore leach-liquors through solvent extraction.
 
 ## Precipitation of Yellowcake
 
-Prior to final purification, uranium present in acidic solutions produced by the ion-exchange or solvent-extraction processes described above, as well as uranium dissolved in carbonate ore leach solutions, is typically precipitated as a polyuranate. From acidic solutions, uranium is precipitated by addition of neutralizers such as sodium hydroxide, magnesia, or (most commonly) aqueous ammonia. Uranium is usually precipitated as ammonium diuranate, (NH<sub>4</sub>)<sub>2</sub>U<sub>2</sub>O<sub>7</sub>.  
+Prior to final purification, uranium present in acidic solutions produced by the solvent-extraction processes described above is typically precipitated as a polyuranate. From acidic solutions, uranium is precipitated by addition of neutralizers such as sodium hydroxide, magnesia, or (most commonly) aqueous ammonia. Uranium is usually precipitated as ammonium diuranate, (NH<sub>4</sub>)<sub>2</sub>U<sub>2</sub>O<sub>7</sub>.  
+
 In all cases, the final uranium precipitate, commonly referred to as yellow cake, is dried. In some cases — e.g., with ammonium diuranate — the yellow cake is ignited, driving off the ammonia and oxidizing the uranium to produce uranium trioxide (UO<sub>3</sub>) or the more complex triuranium octoxide (U<sub>3</sub>O<sub>8</sub>).
 
 ## Refining of Yellowcake
@@ -115,7 +115,7 @@ Certain alloys of depleted uranium are also used in armour for tanks and other m
 
 ## Oxide Fuels
 
-Pellets made of low-enrichment UO2 are universally employed as fuel in commercial light-water reactors that produce electrical energy. The pellets are made by blending appropriate quantities of enriched and natural or depleted UO2 powders, mechanically compacting them, adding an organic binder, pressing into pellets, heating to burn off the binder, and finally sintering at high temperature to 95 percent theoretical density. Fuel pins are fabricated by loading the pellets into a Zircaloy tube.
+Pellets made of low-enrichment UO<sub>2</sub> are universally employed as fuel in commercial light-water reactors that produce electrical energy. The pellets are made by blending appropriate quantities of enriched and natural or depleted UO<sub>2</sub> powders, mechanically compacting them, adding an organic binder, pressing into pellets, heating to burn off the binder, and finally sintering at high temperature to 95 percent theoretical density. Fuel pins are fabricated by loading the pellets into a Zircaloy tube.
 
 Similar procedures are employed to fabricate mixed uranium-plutonium dioxide (MOX) pellets for use in fast-neutron breeder reactors. Unirradiated MOX fuel typically contains 20 to 35 percent plutonium dioxide.
 
