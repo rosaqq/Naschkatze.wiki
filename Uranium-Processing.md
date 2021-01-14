@@ -27,7 +27,7 @@ Also keep in mind the objective of this document is to adapt real processes into
   - near surface: DepthAverageConfig with base line at TBD
   - deep: DepthAverageConfig with base line at TBD
 
-**Processing outline: Ore Crushing -> Initial Refinement (leaching) -> Yellowcake Precipitation -> Purification-> Uranium Dioxide**
+**Basic process outline: Ore Crushing -> Initial Refinement (leaching) -> Yellowcake Precipitation -> Purification-> Uranium Dioxide**
 
 - Process begins by pulverizing ore (-> Crushed Uraninite, TExp pulverizer, impl. Grinder)
 - Initial Refinement:
