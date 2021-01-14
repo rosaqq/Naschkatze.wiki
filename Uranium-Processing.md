@@ -1,4 +1,5 @@
 This page contains information based on the Encyclopedia Britannica's [Uranium Processing trail](https://www.britannica.com/technology/uranium-processing) and the processes used by British Nuclear Fuels PLC for the conversion of uranium ore concentrates to uranium metal and uranium hexafluoride<sup>1</sup>.  
+
 I decided to focus on the acid leaching and solvent extraction pathway, and thus the information here will focus on these methods.  
 
 Also keep in mind the objective of this document is to adapt real processes into a _realistic_ yet implementable minecraft mod. Simplification, creative liberty, selective use of reality will be employed and this should not be considered an accurate reference to the actual uranium refinement processes.
@@ -26,21 +27,29 @@ Also keep in mind the objective of this document is to adapt real processes into
   - near surface: DepthAverageConfig with base line at TBD
   - deep: DepthAverageConfig with base line at TBD
 
-Processing outline: fine crushed ore -> initial refinement (leaching) -> precipitation into yellowcake -> purification -> 
+**Processing outline: Ore Crushing -> Initial Refinement (leaching) -> Yellowcake Precipitation -> Purification-> Uranium Dioxide**
 
 - Process begins by pulverizing ore (-> Crushed Uraninite, TExp pulverizer, impl. Grinder)
 - Initial Refinement:
   - Roasting 
   - Leaching with H<sub>2</sub>SO<sub>4</sub> - agitate 4h to 48h at ambient temperature, pH 1.5.  
-  5 kilograms of manganese dioxide or 1.5 kilograms of sodium chlorate per ton of ore used to force hexavalent oxidation state.
+    5 kilograms of manganese dioxide or 1.5 kilograms of sodium chlorate per ton of ore used to force hexavalent oxidation state.
   - Clarification of leachate, separate clear pregnant leaching solution.
+  - Solvent extraction with DEHPA (di(2-ethylhexyl)phosphoric acid).
+  - Precipitation with aqueous ammonia (NH<sub>3</sub>).
 - Yellowcake
-- Purification
+- Basic Purification:
+  - The yellowcake is ignited, driving off the ammonia and oxidizing the uranium to UO<sub>3</sub> or U<sub>3</sub>O<sub>8</sub>.  
+    This method provides a less pure mix of uranium oxides.
+- Industrial/Advanced Purification:
   - Nitric acid (HNO<sub>3</sub>)
   - Solvent extraction, 20% v/v tributyl phosphate in odorless kerosene.
   - Evaporation: pure uranyl nitrate @ 11% w/v U -> 110% w/v U molten concentrate.
-  - Thermal decomposition of the concentrate (300-350°C) -> Uranium Trioxide, NO<sub>x</sub>, oxygen and steam.
+  - Thermal decomposition of the concentrate (300-350°C) -> Uranium Trioxide, NO<sub>x</sub>, oxygen and steam.  
+    This process is easily automatable and provides high purity uranium oxides.
   - Nitrous fumes can be used to recover nitric acid.
+- Reduction with hydrogen at 480°C to UO<sub>2</sub>
+- Next: Fluoride Production TBD
 
 # Scientific background
 
@@ -66,7 +75,7 @@ Uranium can be removed from acidic ore leach-liquors through solvent extraction.
 ## Precipitation of Yellowcake
 
 Prior to final purification, uranium present in acidic solutions produced by the ion-exchange or solvent-extraction processes described above, as well as uranium dissolved in carbonate ore leach solutions, is typically precipitated as a polyuranate. From acidic solutions, uranium is precipitated by addition of neutralizers such as sodium hydroxide, magnesia, or (most commonly) aqueous ammonia. Uranium is usually precipitated as ammonium diuranate, (NH<sub>4</sub>)<sub>2</sub>U<sub>2</sub>O<sub>7</sub>.  
-In all cases, the final uranium precipitate, commonly referred to as yellow cake, is dried. In some cases—e.g., with ammonium diuranate—the yellow cake is ignited, driving off the ammonia and oxidizing the uranium to produce uranium trioxide (UO<sub>3</sub>) or the more complex triuranium octoxide (U<sub>3</sub>O<sub>8</sub>). In all cases, the final product is shipped to a central uranium-purification facility.
+In all cases, the final uranium precipitate, commonly referred to as yellow cake, is dried. In some cases — e.g., with ammonium diuranate — the yellow cake is ignited, driving off the ammonia and oxidizing the uranium to produce uranium trioxide (UO<sub>3</sub>) or the more complex triuranium octoxide (U<sub>3</sub>O<sub>8</sub>).
 
 ## Refining of Yellowcake
 
