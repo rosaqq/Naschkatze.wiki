@@ -25,8 +25,8 @@ Also keep in mind the objective of this document is to adapt real processes into
 # Game Implementation Plan
  
 - 2 ore levels: 
-  - Near surface: DepthAverageConfig with base line at TBD
-  - Deep: DepthAverageConfig with base line at TBD
+  - Near surface: TopSolidRangeConfig from level 48 to 60.
+  - Deep: DepthAverageConfig with base line at level 15, spread 5.
 
 **Basic process outline: Ore Crushing -> Initial Refinement (leaching) -> Yellowcake Precipitation -> Purification-> Uranium Dioxide**
 
