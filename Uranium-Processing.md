@@ -18,8 +18,10 @@ Also keep in mind the objective of this document is to adapt real processes into
   - [Treatment of Leachates](#treatment-of-leachates)
   - [Precipitation of Yellowcake](#precipitation-of-yellowcake)
   - [Refining of Yellowcake](#refining-of-yellowcake)
-  - [Conversion and isotopic enrichment]()
-
+  - [Conversion and isotopic enrichment](#conversion-and-isotopic-enrichment)
+  - [Reactor-grade uranium](Reactor-grade-uranium)
+  - [Depleted uranium](#depleted-uranium)
+  - [Oxide Fuels](#oxide-fuels)
 # Game Implementation Plan
  
 - 2 ore levels: 
