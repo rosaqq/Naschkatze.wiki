@@ -10,7 +10,7 @@ Also keep in mind the objective of this document is to adapt real processes into
 
 ### General Outline:
 
-- [Game Implementation Plan](#game-implementation-play)
+- [Game Implementation Plan](#game-implementation-plan)
 - [Scientific Background](#scientific-background)
   - [Mining and Concentrating](#mining-and-concentrating)
   - [Roasting](#roasting)
